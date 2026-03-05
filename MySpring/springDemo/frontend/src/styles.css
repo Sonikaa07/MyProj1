@@ -1,0 +1,19 @@
+:root{
+  --bg:#f5f6fa;
+  --card:#fff;
+  --accent:#2b7a78;
+}
+body{font-family: Arial, Helvetica, sans-serif; background:var(--bg); margin:0}
+.app{max-width:1000px;margin:20px auto;padding:10px}
+.nav{display:flex;gap:20px;padding:10px 0}
+.nav a{color:var(--accent);text-decoration:none;font-weight:600}
+.main{padding-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.08);cursor:pointer}
+.card h3{margin:0 0 6px}
+.card p{margin:0;color:#666}
+.vendor-meta{font-size:13px;color:#444;margin-top:8px}
+.btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+.row{display:flex;gap:10px;align-items:center}
+.detail{background:var(--card);padding:16px;border-radius:8px}
+.cart-item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #eee}
